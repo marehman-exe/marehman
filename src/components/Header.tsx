@@ -15,7 +15,7 @@ const NAV = [
 ];
 
 const RESUME_URL =
-  "https://docs.google.com/document/d/1MYjH8kMZqj5bJQ-jWemSxePjGSyEO0bOe-Jg0iDmZgc/edit?tab=t.0";
+  "https://docs.google.com/document/d/1rZfKBCPHGVPWWWw0VyefmPtTkXN1-K1WZ03RA_ojQzk/edit?tab=t.0";
 
 export function Header() {
   const pathname = usePathname();
