@@ -204,7 +204,6 @@ export const certifications = [
     title: "Agentic AI Certified Foundations Associate",
     issuer: "Oracle",
     date: "Dec 3, 2026",
-    file: "/certifications/oracle-agentic-ai-foundations-associate.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/11Nrs9t6zZq75n-WX-CGU9k2b4BSLDfq3/view?usp=drive_web" }],
   },
   {
@@ -212,7 +211,6 @@ export const certifications = [
     title: "Machine Learning Specialization",
     issuer: "DeepLearning.AI · Coursera",
     date: "Nov 4, 2026",
-    file: "/certifications/machine-learning-deeplearningai.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/1W7ysaxcYVE_LOa4TsbR5FRDQ2a5mPXbm/view?usp=drive_web" }],
   },
   {
@@ -220,7 +218,6 @@ export const certifications = [
     title: "Introduction to LangChain - Python",
     issuer: "LangChain",
     date: "Oct 11, 2026",
-    file: "/certifications/introduction-to-langchain.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/1Z9VQCUIMhZ5qytt4QpDFmO8jc_PY1cJY/view?usp=drive_web" }],
   },
   {
@@ -228,7 +225,6 @@ export const certifications = [
     title: "Data Analytics Job Simulation",
     issuer: "Deloitte · Forage",
     date: "Jun 29, 2026",
-    file: "/certifications/data-analytics-job-simulation.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/1vMa2yaAbKiUqwwBjfbaeavqPRHKF4nng/view?usp=drive_web" }],
   },
   {
@@ -236,7 +232,6 @@ export const certifications = [
     title: "Machine Learning Pipelines with Azure ML Studio",
     issuer: "Coursera",
     date: "Jun 9, 2026",
-    file: "/certifications/machine-learning-pipelines-azure-ml-studio.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/1ZCrXVcK672TqwISnkSTHBCzH6HOJY1i0/view?usp=drive_web" }],
   },
   {
@@ -244,7 +239,6 @@ export const certifications = [
     title: "Start Writing Prompts like a Pro",
     issuer: "Google · Coursera",
     date: "May 22, 2026",
-    file: "/certifications/start-writing-prompts-like-a-pro.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/1lG1XLJQtC70KfevINa-5uEsSCnOU7F6O/view?usp=drive_web" }],
   },
   {
@@ -252,7 +246,6 @@ export const certifications = [
     title: "Python Data Analytics",
     issuer: "Meta · Coursera",
     date: "May 19, 2026",
-    file: "/certifications/python-data-analytics.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/1SOrFcxrYNrNGlTWClp2Ivlwx4bFMmvx6/view?usp=drive_web" }],
   },
   {
@@ -260,7 +253,6 @@ export const certifications = [
     title: "Introduction to Large Language Models",
     issuer: "Google Cloud · Coursera",
     date: "Apr 26, 2026",
-    file: "/certifications/introduction-to-large-language-models.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/1eGGnnCJuLghQDRYHbIHE3-8VyZknJsX0/view?usp=drive_web" }],
   },
   {
@@ -268,7 +260,6 @@ export const certifications = [
     title: "Build a free website with WordPress",
     issuer: "Education for Everyone · Coursera",
     date: "Apr 6, 2026",
-    file: "/certifications/build-a-free-website-with-wordpress.pdf",
     driveLinks: [
       { label: "Google Drive copy 1", url: "https://drive.google.com/file/d/1ZLa38RlOrN7X-TUr8hneKYWOyFruzjOI/view?usp=drive_web" },
       { label: "Google Drive copy 2", url: "https://drive.google.com/file/d/1JXX2BRtt9EdtzfK7pXMDJm3vO2NRL0aN/view?usp=drive_web" },
@@ -279,7 +270,6 @@ export const certifications = [
     title: "Building with the Claude API",
     issuer: "Anthropic",
     date: "Mar 28, 2026",
-    file: "/certifications/building-with-the-claude-api.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/1b9_qkpV8MGHSmTUlTyjTliBDhKIl97gZ/view?usp=drive_web" }],
   },
   {
@@ -287,7 +277,6 @@ export const certifications = [
     title: "Critical Thinking in the AI Era",
     issuer: "HP LIFE",
     date: "Mar 17, 2026",
-    file: "/certifications/critical-thinking-in-the-ai-era.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/18Sv2Q2ot3PrUaDl51eSYx_fCmPRIHHn6/view?usp=drive_web" }],
   },
   {
@@ -295,7 +284,6 @@ export const certifications = [
     title: "AI for Beginners",
     issuer: "HP LIFE",
     date: "Mar 14, 2026",
-    file: "/certifications/ai-for-beginners.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/1CkpwopgkNOHtlrK9g0by8srdFBWOTbqX/view?usp=drive_web" }],
   },
   {
@@ -303,7 +291,6 @@ export const certifications = [
     title: "Generative AI Mastermind",
     issuer: "OutSkill",
     date: null,
-    file: "/certifications/generative-ai-mastermind-outskill.pdf",
     driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/17y0KMIvydJIRHIlvI_wgnWrSov7szCQy/view?usp=drive_web" }],
   },
   {

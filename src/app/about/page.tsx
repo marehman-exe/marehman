@@ -166,16 +166,6 @@ export default function AboutPage() {
                 <span className="font-mono text-[11px] text-muted">
                   {cert.date ?? "Date not provided"}
                 </span>
-                {cert.file && (
-                  <a
-                    href={cert.file}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-mono text-[11px] uppercase tracking-[0.08em] text-signal hover:underline"
-                  >
-                    Local PDF ↗
-                  </a>
-                )}
                 {cert.driveLinks?.map((link) => (
                   <a
                     key={link.url}
