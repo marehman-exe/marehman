@@ -260,10 +260,7 @@ export const certifications = [
     title: "Build a free website with WordPress",
     issuer: "Education for Everyone · Coursera",
     date: "Apr 6, 2026",
-    driveLinks: [
-      { label: "Google Drive copy 1", url: "https://drive.google.com/file/d/1ZLa38RlOrN7X-TUr8hneKYWOyFruzjOI/view?usp=drive_web" },
-      { label: "Google Drive copy 2", url: "https://drive.google.com/file/d/1JXX2BRtt9EdtzfK7pXMDJm3vO2NRL0aN/view?usp=drive_web" },
-    ],
+    driveLinks: [{ label: "Google Drive", url: "https://drive.google.com/file/d/1ZLa38RlOrN7X-TUr8hneKYWOyFruzjOI/view?usp=drive_web" }],
   },
   {
     id: "claude-api",
