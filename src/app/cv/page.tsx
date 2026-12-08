@@ -214,10 +214,26 @@ export default function CvPage() {
             <CvSectionHeading>Certifications</CvSectionHeading>
             <div className="flex flex-col gap-1">
               {certifications.map((cert) => (
-                <div key={cert.id} className="break-inside-avoid">
+                <div key={cert.id} className="break-inside-avoid flex flex-wrap justify-between gap-x-3">
                   <span className="font-body text-[13px] leading-snug text-[#2c332f]">
-                    {cert.title}
+                    {cert.title}{cert.issuer ? ` · ${cert.issuer}` : ""}
                   </span>
+                  <div className="flex flex-wrap items-center gap-x-3">
+                    <span className="font-mono text-[11px] text-[#565f5b]">
+                      {cert.date ?? "Date not provided"}
+                    </span>
+                    {cert.driveLinks?.map((link) => (
+                      <a
+                        key={link.url}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-mono text-[11px] text-[#0a6e68] hover:underline"
+                      >
+                        {link.label} ↗
+                      </a>
+                    ))}
+                  </div>
                 </div>
               ))}
             </div>

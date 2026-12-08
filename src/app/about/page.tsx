@@ -155,9 +155,39 @@ export default function AboutPage() {
         <SectionLabel number="07" label="certifications" />
         <ul className="mt-5 flex flex-col gap-2">
           {certifications.map((cert) => (
-            <li key={cert.id} className="flex gap-2 font-body text-sm leading-relaxed text-muted">
-              <span aria-hidden className="mt-1 text-signal font-mono text-xs">▪</span>
-              <span>{cert.title}</span>
+            <li key={cert.id} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-line py-3 last:border-0">
+              <div>
+                <p className="font-body text-sm leading-relaxed text-ink">{cert.title}</p>
+                {cert.issuer && (
+                  <p className="font-mono text-[11px] text-muted">{cert.issuer}</p>
+                )}
+              </div>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                <span className="font-mono text-[11px] text-muted">
+                  {cert.date ?? "Date not provided"}
+                </span>
+                {cert.file && (
+                  <a
+                    href={cert.file}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-mono text-[11px] uppercase tracking-[0.08em] text-signal hover:underline"
+                  >
+                    Local PDF ↗
+                  </a>
+                )}
+                {cert.driveLinks?.map((link) => (
+                  <a
+                    key={link.url}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-mono text-[11px] uppercase tracking-[0.08em] text-signal hover:underline"
+                  >
+                    {link.label} ↗
+                  </a>
+                ))}
+              </div>
             </li>
           ))}
         </ul>
